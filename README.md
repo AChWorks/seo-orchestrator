@@ -4,7 +4,10 @@ SEO Orchestrator is an Agent Skill for organic search performance, technical SEO
 
 ## Install
 
-Download the `seo-orchestrator-v*.zip` asset from [Releases](https://github.com/AChWorks/seo-orchestrator/releases). Import it through the host's Skill upload workflow or extract the `seo-orchestrator/` directory into a supported Skills location. In a Codex project, place it under `.agents/skills/` and invoke `$seo-orchestrator`. Keep `SKILL.md`, references, and assets together. [Codex skill discovery](https://developers.openai.com/codex/skills) · [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+Download the `seo-orchestrator-v*.zip` asset from [Releases](https://github.com/AChWorks/seo-orchestrator/releases).
+
+- **ChatGPT.** Open **Skills**, select **Add**, then **Upload from your computer** and choose the release ZIP. The archive contains one `seo-orchestrator/` directory with `SKILL.md`, the references, and its `assets/icon.svg`. [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+- **Codex.** Extract the `seo-orchestrator/` directory into your project's `.agents/skills/` directory and invoke `$seo-orchestrator`. [Codex skill discovery](https://developers.openai.com/codex/skills)
 
 A first request could be “Use SEO Orchestrator to find the biggest evidence-backed SEO opportunity for this site.” Provide a URL, relevant export, or authorized connection when the analysis needs private data.
 

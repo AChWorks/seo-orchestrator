@@ -1,6 +1,6 @@
 interface:
   display_name: "SEO Orchestrator"
   short_description: "Diagnose and improve organic search performance"
-  icon_small: "./assets/seo-orchestrator.svg"
-  icon_large: "./assets/seo-orchestrator.svg"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
   default_prompt: "Use $seo-orchestrator to find the biggest evidence-backed SEO opportunity for this site."
