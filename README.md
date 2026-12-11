@@ -20,10 +20,11 @@ The [Skill source](skill/SKILL.md) lives under `skill/`. Codex discovers it from
 - [Evaluation cases](evals/README.md)
 - [Original implementation and review](https://github.com/AChWorks/ach-seo-suite/pull/2)
 
-To rebuild the installable asset from a release tag, archive the `skill` tree and give it the Skill's directory name. The ZIP contains the files imported by a Skill host.
+To rebuild the installable ZIP, set `tag` to the release version and archive its `skill` directory.
 
 ```sh
+tag=v0.1.2
 git archive --format=zip --prefix=seo-orchestrator/ \
-  --mtime="$(git log -1 --format=%cI v0.1.0)" \
-  --output=seo-orchestrator-v0.1.0.zip v0.1.0:skill
+  --mtime="$(git log -1 --format=%cI "$tag")" \
+  --output="seo-orchestrator-${tag}.zip" "${tag}:skill"
 ```
