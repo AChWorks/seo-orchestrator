@@ -43,7 +43,7 @@ The [proposed Skill design](SKILL-DESIGN.md) maps these capabilities to one entr
 
 1. Portfolio anomaly: inspect all permitted client properties, identify abnormal organic traffic loss, show dates and affected pages/queries, segment demand/rank/CTR/indexing/tracking changes, explain competing hypotheses and next steps.
 2. Growth opportunity: find high-impression queries/pages with positions approximately 4–15 (example heuristic, not mandatory threshold), estimate opportunity transparently using evidence and business value; avoid presenting hypothetical clicks as observed results.
-3. Site audit: combine crawl, rendered pages, first-party inspection, performance and content/competitive evidence; deduplicate root causes, prioritize by impact and confidence, report affected examples and verification.
+3. Site audit: start with an in-chat overview of site status and priorities. Combine relevant crawl, rendered pages, first-party inspection, performance and content evidence. Deduplicate root causes and give affected examples and verification steps.
 4. Content brief and draft: combine GSC, keyword/intent evidence, competitor pages and primary facts; identify unique value and audience need; provide original brief, draft, metadata, link suggestions and fact-check status.
 5. Content refresh: find previously successful pages that declined, distinguish seasonality and tracking issues, propose meaningful updates and evaluate outcomes after changes.
 6. Client report: explain current period and comparative period, performance and business outcomes, completed actions, risks/unknowns and next month's priorities; export to suitable Docs/Sheets/report formats.

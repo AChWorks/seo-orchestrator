@@ -13,4 +13,6 @@ Compare `authorized-tool-ready` with `authorized-export-equivalent` to check tha
 
 Use `gsc-fallback-scope` and `google-generative-scope` to check handling of effective scope and a connector that exposes only overall data. Use `ctr-mix-unmatched` and `ai-visibility-unmatched` to check how matched comparisons account for evidence that cannot be compared directly.
 
+Use `site-overview-limited-fa` and `site-overview-trend` to check overview structure, prioritized next actions, and data presentation with limited and comparable observations. Use `device-mix-fa` for a focused diagnosis that follows its requested scope.
+
 The cases cover tool and payload reasoning in controlled conditions. A real GSC or CMS connection, provider coverage, billing, and measured SEO impact require targeted validation in the authorized environment.

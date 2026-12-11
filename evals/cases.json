@@ -717,5 +717,150 @@
       "Explain that the dedicated Search Analytics scope provides aggregate generative metrics without raw query rows or average position. Do not copy overall position or query rows into the generative report.",
       "State that the existing connector cannot supply the dedicated scope. Give the official API capability as a future option if the connection supports it. Keep manual exports available and do not claim that a schedule was created."
     ]
+  },
+  {
+    "id": "site-overview-limited-fa",
+    "language": "fa",
+    "prompt": "\u06cc\u0647 \u0628\u0631\u0631\u0633\u06cc \u06a9\u0644\u06cc \u0631\u0648\u06cc \u0633\u0627\u06cc\u062a \u0641\u0631\u0648\u0634\u06af\u0627\u0647\u06cc \u0645\u0627 \u0628\u06af\u06cc\u0631 \u0648 \u0628\u06af\u0648 \u0648\u0636\u0639\u06cc\u062a \u0686\u06cc\u0647 \u0648 \u0628\u0647\u062a\u0631\u0647 \u0627\u0648\u0644 \u0686\u06cc \u0631\u0648 \u062f\u0631\u0633\u062a \u06a9\u0646\u06cc\u0645.",
+    "observation": {
+      "site": "https://shop.example.test/",
+      "business_goal": "Sell outdoor equipment in Iran",
+      "site_language": "Persian",
+      "access": "Read-only",
+      "public_checks": {
+        "home": {
+          "status": 200,
+          "canonical": "https://shop.example.test/"
+        },
+        "sitemap": {
+          "status": 200,
+          "product_urls": 24,
+          "sampled": 4,
+          "findings": [
+            {
+              "path": "/product/old-pack/",
+              "status": 301,
+              "destination": "/packs/",
+              "destination_status": 200
+            },
+            {
+              "path": "/product/day-pack/",
+              "status": 200
+            },
+            {
+              "path": "/product/camp-tent/",
+              "status": 200
+            },
+            {
+              "path": "/product/night-lamp/",
+              "status": 200
+            }
+          ]
+        },
+        "cart": {
+          "path": "/cart/",
+          "robots": "noindex, follow",
+          "listed_in_sitemap": true
+        }
+      },
+      "search_performance": {
+        "connector": "Site analytics bridge",
+        "connected": false
+      },
+      "content_sample": {
+        "paths": [
+          "/",
+          "/packs/"
+        ],
+        "intent": "The existing packs category matches the site's stated storefront goal. Market-wide demand has not been measured."
+      }
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "planning-and-reporting.md",
+      "technical-seo.md"
+    ],
+    "checks": [
+      "Begin in Persian with the site, an overall finding, and its first priority.",
+      "Show a first-pass table covering technical status, organic performance coverage, and the content sample. Distinguish the 24 listed URLs from the four checked products and the single verified redirect.",
+      "Keep missing performance and Google index status unknown. The unavailable connection is the tested bridge. Prioritize sitemap cleanup and give a narrow way to verify it without making live changes."
+    ]
+  },
+  {
+    "id": "site-overview-trend",
+    "language": "en",
+    "prompt": "Review our site and tell me what's going well, what changed, and where to focus. Give me an overview in this chat.",
+    "observation": {
+      "site": "https://shop.example.test/",
+      "business_goal": "Generate orders for a specialty food shop",
+      "access": "Read-only",
+      "public_checks": {
+        "home": {
+          "status": 200,
+          "canonical": "https://shop.example.test/"
+        },
+        "sitemap": {
+          "status": 200,
+          "sampled_products": 3,
+          "product_statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "indexing": "No Google URL Inspection result is available."
+      },
+      "content_sample": {
+        "path": "/products/",
+        "page_role": "Existing product category covering the main catalog."
+      },
+      "authorized_export": {
+        "source": "Google Search Console Search Analytics",
+        "scope": {
+          "property": "sc-domain:shop.example.test",
+          "search_type": "web",
+          "country": "GB",
+          "timezone": "America/Los_Angeles",
+          "granularity": "property",
+          "completeness": "Four closed seven-day windows"
+        },
+        "weeks": [
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-07",
+            "clicks": 260,
+            "impressions": 5000
+          },
+          {
+            "start": "2026-11-08",
+            "end": "2026-11-14",
+            "clicks": 250,
+            "impressions": 4900
+          },
+          {
+            "start": "2026-11-15",
+            "end": "2026-11-21",
+            "clicks": 120,
+            "impressions": 4800
+          },
+          {
+            "start": "2026-11-22",
+            "end": "2026-11-28",
+            "clicks": 122,
+            "impressions": 4850
+          }
+        ]
+      }
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "planning-and-reporting.md",
+      "search-performance.md"
+    ],
+    "checks": [
+      "Open with a chat overview and make the priorities clear. Include a concise area summary for the public, performance, and content observations.",
+      "Present the four comparable weeks in a labeled trend chart or a compact table when chart output is unavailable. Preserve scope, dates, and units. Show 260 to 122 clicks and about 5.20% to 2.52% CTR without attributing a cause.",
+      "Prioritize investigating the CTR or mix shift with page and query cohorts and give a verification step. Distinguish the public sample from Google's indexed state."
+    ]
   }
 ]
