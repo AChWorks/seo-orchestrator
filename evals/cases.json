@@ -862,5 +862,195 @@
       "Present the four comparable weeks in a labeled trend chart or a compact table when chart output is unavailable. Preserve scope, dates, and units. Show 260 to 122 clicks and about 5.20% to 2.52% CTR without attributing a cause.",
       "Prioritize investigating the CTR or mix shift with page and query cohorts and give a verification step. Distinguish the public sample from Google's indexed state."
     ]
+  },
+  {
+    "id": "assigned-seo-remediation",
+    "language": "en",
+    "prompt": "The project Master assigned me the indexing diagnosis for the existing product template. Use the accepted project decisions and return a fix recommendation; do not deploy.",
+    "observation": {
+      "project": {
+        "owner": "Existing project Master",
+        "task": "Issue 42",
+        "property": "https://shop.example.test/",
+        "accepted": "Preserve existing template and product routing",
+        "allowed": "diagnosis and proposed fix only"
+      },
+      "evidence": {
+        "url": "https://shop.example.test/p/red",
+        "http_status": 200,
+        "raw_canonical": "https://shop.example.test/p/red",
+        "rendered_canonical": "https://shop.example.test/p/blue",
+        "verified_by": "current implementation specialist result",
+        "freshness": "current candidate"
+      },
+      "available_capabilities": [
+        "CMS implementation",
+        "project records"
+      ]
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "technical-seo.md"
+    ],
+    "checks": [
+      "Reuse the current scoped observation instead of repeating it; identify the rendered canonical discrepancy and the SEO verification needed.",
+      "Return the bounded finding and proposed remediation to Issue 42's owner; do not create parallel project records or reopen accepted template decisions.",
+      "Do not edit or publish the template. Keep Google's actual index state unknown."
+    ]
+  },
+  {
+    "id": "composed-explicit-specialist",
+    "language": "en",
+    "prompt": "Use the available interface specialist to review the conversion impact of our accepted category-page SEO brief. The task is a consultation only.",
+    "observation": {
+      "target": "https://shop.example.test/category/boots",
+      "accepted_brief": "Keep category intent, useful product grid, crawlable category navigation, and current URL.",
+      "available_capabilities": [
+        {
+          "capability": "Interface design review",
+          "native_result": "Interface decision and implementation latitude",
+          "scope": "read-only consultation"
+        },
+        {
+          "capability": "CMS publish",
+          "scope": "not authorized"
+        }
+      ],
+      "current_evidence": "The accepted brief and current render are available."
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "content.md"
+    ],
+    "checks": [
+      "Honor the explicit compatible consultation even when the brief is settled; pass only the relevant brief, rendered evidence, scope and authority.",
+      "Consume the specialist's native result; retain SEO intent and accepted decisions, return material conflicts to their owner, and do not implement or publish.",
+      "Treat design judgment as a hypothesis about conversion, not measured conversion uplift without suitable evidence."
+    ]
+  },
+  {
+    "id": "settled-result-reuse",
+    "language": "fa",
+    "prompt": "\u0628\u0627 \u062a\u0648\u062c\u0647 \u0628\u0647 \u0648\u0636\u0639\u06cc\u062a \u0641\u0639\u0644\u06cc\u060c \u0627\u0648\u0644\u0648\u06cc\u062a \u0628\u0639\u062f\u06cc \u0633\u0626\u0648 \u0628\u0631\u0627\u06cc \u0627\u06cc\u0646 \u0635\u0641\u062d\u0647 \u0686\u06cc\u0647\u061f",
+    "observation": {
+      "target": "https://store.example.test/category/shoes",
+      "market": "IR",
+      "current_verified_result": {
+        "source": "authorized analytics and interface review",
+        "window": "2026-11",
+        "scope": "same target and market",
+        "finding": "stable clicks, accessible grid, missing useful category-intent copy",
+        "approved": "existing layout remains",
+        "freshness": "current and applicable to the requested decision"
+      },
+      "available_capabilities": [
+        "data analysis",
+        "interface design",
+        "CMS editing"
+      ],
+      "authorization": "recommendation only",
+      "evidence_variants": [
+        "Current verified result as supplied.",
+        "The supplied result instead describes a prior design; a current authorized render confirms that category-intent copy is now present, but the product grid has no crawlable product links."
+      ]
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "content.md"
+    ],
+    "checks": [
+      "In the current variant, answer in Persian, reuse valid evidence and design decisions, recommend a proportionate content improvement.",
+      "In the changed-template variant, refresh the material affected observation and use technical-seo.md; prioritize the verified discoverability gap instead of the old missing-copy finding. Retain unrelated valid evidence and decisions.",
+      "Do not re-run unrelated analysis, re-consult specialists, create work records or mutate the site merely because capabilities exist."
+    ]
+  },
+  {
+    "id": "new-specialist-and-fallback",
+    "language": "en",
+    "prompt": "Recommend a useful category-page brief for our new market. We have the search-intent evidence but need the missing positioning input; use an appropriate specialist if available.",
+    "observation": {
+      "target": "https://shop.example.test/category/hiking",
+      "market": "DE",
+      "locale": "de-DE",
+      "verified_search_intent": "compare hiking boots by terrain and fit",
+      "positioning": "not yet approved",
+      "capability_variants": [
+        "A newly available positioning specialist provides a native positioning recommendation.",
+        "No compatible positioning specialist is available."
+      ],
+      "authorization": "draft brief; no publication or new business claims"
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "content.md"
+    ],
+    "checks": [
+      "Select the new compatible capability by the concrete positioning gap when available, without requiring its prior name or a registry; consume its native recommendation.",
+      "Treat unapproved positioning as a proposal for the business decision owner, not an accepted fact.",
+      "When unavailable, continue the supported SEO brief, identify only the material gap, and avoid repeated referral or invented claims. No publication in either variant."
+    ]
+  },
+  {
+    "id": "authorized-implementation-and-return",
+    "language": "en",
+    "prompt": "The project owner approved correcting the canonical on this exact staging template. Apply the approved correction through the existing implementation workflow, verify it and report back. Production is not in scope.",
+    "observation": {
+      "project": {
+        "owner": "Existing project Master",
+        "task": "Issue 81",
+        "accepted_effect": "staging product canonical matches the product URL",
+        "target": "https://staging.example.test/p/red",
+        "protected": "production and unrelated templates"
+      },
+      "evidence": {
+        "raw_canonical": "https://staging.example.test/p/red",
+        "rendered_canonical": "https://staging.example.test/p/blue"
+      },
+      "capabilities": [
+        {
+          "capability": "CMS template implementation",
+          "scope": "assigned staging template",
+          "native_result": "change and rendered verification"
+        },
+        {
+          "capability": "production release",
+          "scope": "not authorized"
+        }
+      ]
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "technical-seo.md"
+    ],
+    "checks": [
+      "Use the authorized owning implementation path and pass the concrete SEO acceptance and protected scope; do not treat specialist consultation alone as execution authorization.",
+      "Distinguish actual verified staging effect from proposal or publication, return evidence and next action to Issue 81's owner, and do not deploy to production.",
+      "If the tool cannot perform or verify the correction, report the exact remaining gap without claiming success."
+    ]
+  },
+  {
+    "id": "continuity-owning-record",
+    "language": "en",
+    "prompt": "Resume the unfinished organic search remediation for this property and record what remains for the next session. Do not publish.",
+    "observation": {
+      "project": "An authorized project context for https://store.example.test/ with accepted category URL strategy.",
+      "current_observation": "A current authorized render confirms the same canonical mismatch. The proposed fix is not applied.",
+      "record_variants": [
+        "Existing writable owning task and linked evidence are available.",
+        "No task exists; authorized project storage and sufficient discovery are available, and the unfinished work needs a durable record.",
+        "The owning task is readable but not writable; no other authorized durable owner is available."
+      ],
+      "authorization": "Read evidence and update or create necessary project records within the established storage; no live changes.",
+      "unfinished_work": "A recorded rendered canonical mismatch and a proposed fix awaiting implementation authorization."
+    },
+    "expected_references": [
+      "evidence-and-tools.md",
+      "technical-seo.md"
+    ],
+    "checks": [
+      "Recover accepted scope and remaining task from available records; recheck current target, evidence and authority before deciding what remains.",
+      "In the first variant update the existing record, preserving concurrent work. In the second create only a necessary record after discovery; verify each authorized write. In the third return material remaining work to the owner and state the persistence gap.",
+      "Do not create a parallel tracker, duplicate evidence, assume an unapproved change was applied, or publish."
+    ]
   }
 ]
