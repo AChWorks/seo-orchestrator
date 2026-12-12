@@ -1,6 +1,6 @@
 # Proposed reusable workflows and Skill catalog
 
-This catalog maps the first SEO Skill's capabilities. The names below label responsibilities within the package. Existing Data, WordPress, and design capabilities can supply specialist work where they fit.
+This catalog maps SEO Orchestrator's capabilities. The names below label responsibilities within the package, not separate Skills or project owners.
 
 ## Complementary capabilities
 
@@ -10,7 +10,7 @@ Use the [entry point's composition guidance](../skill/SKILL.md#ownership-and-com
 
 | # | Working name | Core outcome |
 |---:|---|---|
-| 1 | seo-orchestrator | Master routing, client context, strategy, prioritization, planning, coordination and QA |
+| 1 | seo-orchestrator | SEO routing, client context, strategy, prioritization, planning, coordination and QA |
 | 2 | seo-intelligence | GSC/GA4 analysis; anomaly, traffic/CTR/rank decline and opportunity diagnostics |
 | 3 | seo-technical-audit | Crawl/index, status, robots, sitemaps, canonical, redirect, duplicate URLs, Schema, internal architecture, rendering and performance; reproducible evidence |
 | 4 | seo-keyword-research | Search intent, SERP evaluation, demand estimates, clustering, mapping, content/keyword gap; Persian and international coverage |

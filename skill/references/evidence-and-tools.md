@@ -27,7 +27,7 @@ Before repeating a metered or side-effecting call after an ambiguous error, look
 - Label what was directly observed, derived from observations, estimated by a provider, inferred, hypothetical, or unavailable. Record unexplained discrepancies after checking scope and measurement method. Distinguish zero observed, missing data, provisional data, and an inapplicable check.
 - Size retrieval to the decision. Select representative pages or segments and use aggregate results when totals are needed. Sample coverage, response caps, omissions, and exhausted cursors affect what a result can claim.
 - Keep evidence only in the authorized project context. When handing it to another workflow, pass the target, window and locale, source or artifact reference, material limits, relevant accepted decision or effect, and remaining question.
-- When continuity matters, recover and update only the established authorized record for the outcome, evidence, applicable change or verification state, remaining decision and next action. Verify the update; if the record is unavailable or read-only, return the information to its owner without claiming persistence. No parallel tracker.
+- When continuity matters, recover relevant decisions, evidence and unfinished work from their established records; recheck current target, evidence and authority for state-dependent actions. Reuse the owning record; create a needed, authorized record only after checking it does not already exist. Preserve concurrent updates; record outcome, evidence, change/verification state, remaining decision and next action. Verify persistence; if unavailable or read-only, return material information to its owner without claiming it was saved. No parallel tracker.
 
 ## Search Console data handling
 

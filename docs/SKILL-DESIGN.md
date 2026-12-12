@@ -13,7 +13,7 @@ The Skill should handle individual URLs, entire projects, and client portfolios.
 | Section of `SKILL.md` | Responsibility |
 |---|---|
 | **Description and activation** | Use a discoverable name and description with realistic requests such as "Why did clicks fall?", "Is this page indexable?", and "We need new content for this category." Identify whether the user wants an explanation or a specific action. |
-| **Goal, scope, and deliverable** | Recover the relevant domain or property, whether the work concerns one page or the whole site, the user's goal, applicable market and language, and the intended deliverable. Ask a follow-up only when ambiguity changes the method or result. |
+| **Goal, scope, and deliverable** | Recover the relevant domain or property, whether the work concerns one page or the whole site, the user's goal, applicable market and language, and the intended deliverable. Ask a follow-up only when material uncertainty remains after safe discovery. |
 | **Ownership and composition** | The [entry point](../skill/SKILL.md#ownership-and-composition) owns standalone versus assigned work, optional specialist selection, reuse, and return to the established decision owner. |
 | **Routing and reference loading** | Choose a primary workflow for each deliverable. Load an additional reference when it supplies necessary evidence or produces a required outcome. For combined requests, share applicable evidence across workflows. |
 | **Evidence collection and validation** | For data-dependent work, apply the tools and evidence reference. Discover a suitable capability, verify scope and access, and use the best available source. Choose a fallback based on what can still be established. |
