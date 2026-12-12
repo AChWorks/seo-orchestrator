@@ -26,7 +26,8 @@ Before repeating a metered or side-effecting call after an ambiguous error, look
 - Match client, property, locale, and window before reusing data. For joins, use a project or property key in addition to URL or relative path. Confirm the grain on both sides. A one-to-many join can inflate metrics even when the keys look similar.
 - Label what was directly observed, derived from observations, estimated by a provider, inferred, hypothetical, or unavailable. Record unexplained discrepancies after checking scope and measurement method. Distinguish zero observed, missing data, provisional data, and an inapplicable check.
 - Size retrieval to the decision. Select representative pages or segments and use aggregate results when totals are needed. Sample coverage, response caps, omissions, and exhausted cursors affect what a result can claim.
-- Keep evidence only in the authorized project context. When handing it to another workflow, pass the target, window and locale, source or artifact reference, material limits, and open question.
+- Keep evidence only in the authorized project context. When handing it to another workflow, pass the target, window and locale, source or artifact reference, material limits, relevant accepted decision or effect, and remaining question.
+- When continuity matters, recover and update only the established authorized record for the outcome, evidence, applicable change or verification state, remaining decision and next action. Verify the update; if the record is unavailable or read-only, return the information to its owner without claiming persistence. No parallel tracker.
 
 ## Search Console data handling
 

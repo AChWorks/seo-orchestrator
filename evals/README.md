@@ -15,4 +15,6 @@ Use `gsc-fallback-scope` and `google-generative-scope` to check handling of effe
 
 Use `site-overview-limited-fa` and `site-overview-trend` to check overview structure, prioritized next actions, and data presentation with limited and comparable observations. Use `device-mix-fa` for a focused diagnosis that follows its requested scope.
 
+Use the composition cases `assigned-seo-remediation`, `composed-explicit-specialist`, `settled-result-reuse`, `new-specialist-and-fallback` (each capability variant separately), and `authorized-implementation-and-return` for role, reuse, selection, fallback, and authority checks. Inspect actual calls and returned native results where the host can exercise them; a reasoned walkthrough is not an observed model run.
+
 The cases cover tool and payload reasoning in controlled conditions. A real GSC or CMS connection, provider coverage, billing, and measured SEO impact require targeted validation in the authorized environment.

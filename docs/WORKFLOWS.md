@@ -2,21 +2,9 @@
 
 This catalog maps the first SEO Skill's capabilities. The names below label responsibilities within the package. Existing Data, WordPress, and design capabilities can supply specialist work where they fit.
 
-## Existing installed Skills identified in the discussion
+## Complementary capabilities
 
-| Skill | Potential role |
-|---|---|
-| web-perf (Cloudflare) | Web performance, Lighthouse, Core Web Vitals |
-| wp-native-builder | Native WordPress implementation and technical corrections |
-| product-interface-designer | Landing page, UX, accessibility, CRO; Owner approval for visible changes |
-| data/metric-diagnostics | Metric change and traffic decline diagnostics |
-| data/build-dashboard | Performance dashboards |
-| data/build-report | Client analytical reports |
-| data/analyze-data-quality | Data completeness, grain and trustworthy analysis |
-| google-sheets | Keyword maps, client metrics, editorial planning |
-| google-docs | Drafting/report collaboration |
-
-Other relevant existing capabilities: skill-creator for packaging/validation, github-project-orchestrator for future repository delivery, ach-idea-advisor for unresolved ownership/architecture, existing upstream OpenSEO Skills (not installed/inspected in depth yet). Confirm installed capabilities when resuming.
+Use the [entry point's composition guidance](../skill/SKILL.md#ownership-and-composition) to select compatible available expertise for a material need or an explicit compatible request. Examples: web performance measurement; CMS-native implementation; interface design and accessibility; analytical diagnostics, data quality, dashboards and reports; editorial or spreadsheet collaboration; engineering delivery and architecture decisions. These are capabilities, not required Skills or a current installation inventory.
 
 ## Proposed catalog (14 capabilities)
 
